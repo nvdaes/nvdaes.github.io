@@ -15,7 +15,7 @@ Al usar la versión rc, estarás eligiendo el canal beta/rc y solo recibirás no
 
 Para volver al canal estable, actualiza manualmente NVDA a la última versión estable.
 
-### Enlaces
+## Enlaces
 
 - [Descargar NVDA 2026.3.2rc1](https://download.nvaccess.org/releases/2026.3.2rc1/nvda_2026.3.2rc1.exe)
   - SHA256: 1a0057e3653e8a046557e3fe7fca84ffcf718848d9d6fe4d0b1988ba96d706bd
